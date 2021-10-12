@@ -16,27 +16,27 @@
  15. To use the GPU on the cluster we also need to get some software from NVIDIA called cuDNN. Specifically we need to get cuDNN version 8.2 which can be downloaded here: https://developer.nvidia.com/cudnn
  16. Once downloaded place the folder in the "DeepCell" folder on the cluster. For the files provided here to run with the least amount of modifications this file should be named "cuda"
  17. at this point you should have all the files you need to run DeepCell, and your directory should look like this:
-/home/<username>/DeepCell
-├── cuda
-│   ├── include
-│   ├── lib64
-│   └── NVIDIA_SLA_cuDNN_Support.txt
-├── DeepCellEnv
-│   ├── bin
-│   ├── etc
-│   ├── include
-│   ├── lib
-│   ├── lib64 -> lib
-│   ├── pip-selfcheck.json
-│   └── share
-└── DeepCellHelper
-    ├── Cyto_Nuc_DeepCell.py
-    ├── dcHelper.py
-    ├── DeepCellRequirements.txt
-    ├── DownsizeScan.py
-    ├── README.md
-    ├── RunDeepCell.py
-    └── SubmitDeepCellJob.sh
+> /home/<username>/DeepCell
+> ├── cuda
+> │   ├── include
+> │   ├── lib64
+> │   └── NVIDIA_SLA_cuDNN_Support.txt
+> ├── DeepCellEnv
+> │   ├── bin
+> │   ├── etc
+> │   ├── include
+> │   ├── lib
+> │   ├── lib64 -> lib
+> │   ├── pip-selfcheck.json
+> │   └── share
+> └── DeepCellHelper
+>     ├── Cyto_Nuc_DeepCell.py
+>     ├── dcHelper.py
+>     ├── DeepCellRequirements.txt
+>     ├── DownsizeScan.py
+>     ├── README.md
+>     ├── RunDeepCell.py
+>     └── SubmitDeepCellJob.sh
 
 
 
