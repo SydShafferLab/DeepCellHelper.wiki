@@ -12,7 +12,7 @@
  11. Now set up your virtual environment by entering the line `python -m virtualenv DeepCellEnv`
  12. Next activate your virtual environment by entering `source /home/<username>/DeepCell/DeepCellEnv/bin/activate`, replacing <username> with your PMACS username
  13. We can now install the necessary packages in this environment by running: `pip install -r /home/<username>/DeepCell/DeepCellHelper/DeepCellRequirements.txt`, replacing `<username>` with your PMACS username
- 14. Your virtual environment is now ready. If you ever want to leave the virtual environment simply enter `deactivate`, every time you want to active the environment enter: `source /home/<username>/BarcodeAnalysis/10xbc/bin/activate`
+ 14. Your virtual environment is now ready. If you ever want to leave the virtual environment simply enter `deactivate`, every time you want to active the environment enter: `source /home/<username>/DeepCell/DeepCellEnv/bin/activate`
 
 
 
