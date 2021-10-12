@@ -9,7 +9,7 @@
  7. You should now be in a session on the terminal.Enter `bsub -Is bash` to start up a node
  8. We will now make sure we are in the correct python version by entering the command `module load python/3.6.3`. If this worked you should be able to enter `python --version` and see the output `Python 3.6.3`
  9. Enter `cd /home/<username>/DeepCell/` replacing `<username>` with your PMACS username. (tip: to get paths of folders I usually right click on them in cyberduck, select "copy URL", and select either choice, and keep everything after ".edu")
- 11. Now set up your virtual environment by entering the line `python -m virtualenv DeepCellenv`
+ 11. Now set up your virtual environment by entering the line `python -m virtualenv DeepCellEnv`
  12. Next activate your virtual environment by entering `source /home/<username>/DeepCell/DeepCellEnv/bin/activate`, replacing <username> with your PMACS username
  13. We can now install the necessary packages in this environment by running: `pip install -r /home/gharm/DeepCell/DeepCellHelper/DeepCellRequirements.txt`, replacing `<username>` with your PMACS username
  14. Your virtual environment is now ready. If you ever want to leave the virtual environment simply enter `deactivate`, every time you want to active the environment enter: `source /home/<username>/BarcodeAnalysis/10xbc/bin/activate`
