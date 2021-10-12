@@ -41,6 +41,20 @@
 ```
 
 
+## Running DeepCell
+
+1. The main file that will be edited each time you run DeepCell is "RunDeepcell.py" which can be found in the DeepCellHelper folder. This file contains the main parameters to change during your run. I suggest you make a copy of this file and save it with the parameters you used each time to maintain a record of what was run.
+2. The first parameter is entering what file to run your analysis on. The input here has to be a tif file. You can either enter a path directly to a tif file, or use glob to return a list of tif files you would like to be run together with the same parameters.
+3. For the NucleusChannel enter the channel that contains the nuclear stain you would like DeepCell to use to segment the nucleus. If you don't want to segment the nucleus and/or you have no nuclear stain enter 0 here.
+4. For the CytoplasmChannel enter the channel that contains the cytoplasm stain you would like DeepCell to use to segment the cytoplasm. If you don't want to segment the cytoplasm and/or you have no cytoplasm stain enter 0 here.
+5. For the objective enter the magnification you used to take the images being segmented. The purpose of this parameter is to give the model information about um/pixel. Therefor if you used the Shaffer lab scope you can just enter the objective and the correct um/pixel value will be chosen. If you are using another scope you will need to go into the Cyto_Nuc_DeepCell.py file and set the correct um/pixel value for each objective.
+6. For the type either enter TC or tissue. Depending on what you enter here it will select model that was trained on cells plated in a dish or cells from tissue slices respectively.
+7. Finally you will need to change my user name to your username in the path on line 24 so that the script can find the RunDeepCell function. Save all these changes and close out of the file!
+8. Now open up the File SubmitDeepCellJob.sh. Here you will need to adjust all the paths so that they point to the correct files.
+9. For line 12 you should only need to change my username to yours if your directory is set up the same as mine, and that is also true for line 14
+10. On line 14 enter the path to the "RunDeepcell.py" file you just finished editing in step 7 above. Save the file and close out.
+11. You can now run DeepCell by running: `bsub < /path/to/SubmitDeepCellJob.sh` (NOTE: you must be in an active DeepCell virtual environment when you run this)
+12. If everything works properly the output should be tif files containing masks of the nuclei and/or cytoplasms depending on what you specified
 
 
 
