@@ -13,6 +13,13 @@
  12. Next activate your virtual environment by entering `source /home/<username>/DeepCell/DeepCellEnv/bin/activate`, replacing <username> with your PMACS username
  13. We can now install the necessary packages in this environment by running: `pip install -r /home/<username>/DeepCell/DeepCellHelper/DeepCellRequirements.txt`, replacing `<username>` with your PMACS username
  14. Your virtual environment is now ready. If you ever want to leave the virtual environment simply enter `deactivate`, every time you want to active the environment enter: `source /home/<username>/DeepCell/DeepCellEnv/bin/activate`
+ 15. To use the GPU on the cluster we also need to get some software from NVIDIA called cuDNN. Specifically we need to get cuDNN version 8.2 which can be downloaded here: https://developer.nvidia.com/cudnn
+ 16. Once downloaded place the folder in the "DeepCell" folder on the cluster. For the files provided here to run with the least amount of modifications this file should be named "cuda"
+ 17. at this point you should have all the files you need to run DeepCell, and your directory should look like this:![](/Users/guillaumeharmange/Desktop/Screen Shot 2021-10-12 at 2.12.20 PM.png) 
+
+
+
+
 
 
 
